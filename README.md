@@ -1,5 +1,13 @@
 # @plurimath/mml
 
+> **Deprecated.** This repository built the 0.1.x line of the
+> `@plurimath/mml` npm package — the Opal compilation of the Ruby mml
+> gem. The package name is now the native TypeScript port, published as
+> 1.x from [plurimath/mml-ts](https://github.com/plurimath/mml-ts).
+> This repository is no longer released, and the Opal build is not kept
+> in step with the Ruby gem (the upstream Opal compatibility layer was
+> retired).
+
 JavaScript release of [plurimath/mml](https://github.com/plurimath/mml),
 Opal-compiled and published as `@plurimath/mml` on npm.
 
